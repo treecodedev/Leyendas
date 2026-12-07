@@ -1,11 +1,11 @@
 # Leyendas
 
-> *Un niño luchador contra las leyendas de México.*
+> *Un niño/niña luchador@ contra las leyendas de México.*
 
 ## Datos Generales del Juego
 
 * **Género / Estilo:** Plataformas 3D de acción arcade con personajes dibujados a mano (desarrollado con Godot).
-* **Sinopsis:** Kaleb, un niño luchador enmascarado, recorre escenarios de México para llegar al altar de cempasúchil. En el camino lo esperan los secuaces de las leyendas del folclore y, al final, la leyenda misma: La Nahuala, La Llorona, la Momia Vaquera, el Chupacabras, el Chaneque, la Piñata Malvada y el Charro Negro.
+* **Sinopsis:** Kaleb y Alesi un par de niños luchadores enmascarados, recorre escenarios de México para llegar al altar de cempasúchil. En el camino lo esperan los secuaces de las leyendas del folclore y, al final, la leyenda misma: La Nahuala, La Llorona, la Momia Vaquera, el Chupacabras, el Chaneque, la Piñata Malvada y el Charro Negro.
 * **Plataformas:** Android, iPhone (iOS), Windows, Linux y Mac.
 * **Características principales:**
   * **Combate:** Golpe, giro de luchador, pisotón, barrida y la Estrella Luchadora cuando el medidor está lleno.
@@ -23,12 +23,12 @@
 ### Descarga Directa
 * **Prototype (Web):** [Leyendas/play](https://treecode.dev/proyectos/Leyendas/play/index.html)
 * **Android (APK para instalar):** [Leyendas/download/apk](https://github.com/treecodedev/Leyendas/raw/refs/heads/main/download/Leyendas.apk)
-* **Windows (64 bits):** [Leyendas/download/windows](https://github.com/treecodedev/Leyendas/raw/refs/heads/main/download/LeyendasWindows.zip)
-* **Linux (x86_64):** [Leyendas/download/linux](https://github.com/treecodedev/Leyendas/raw/refs/heads/main/download/LeyendasLinux.zip)
-* **macOS (App para Mac):** [Leyendas/download/macOs](https://github.com/treecodedev/Leyendas/raw/refs/heads/main/download/LeyendasMac.zip)
+* **Windows (64 bits):** [Leyendas/download/windows](https://github.com/treecodedev/Leyendas/raw/refs/heads/main/download/Leyendas-windows.zip)
+* **Linux (x86_64):** [Leyendas/download/linux](https://github.com/treecodedev/Leyendas/raw/refs/heads/main/download/Leyendas-linux.zip)
+* **macOS (App para Mac):** [Leyendas/download/macOs](https://github.com/treecodedev/Leyendas/raw/refs/heads/main/download/Leyendas-macos.zip)
 
 ### Tiendas Oficiales
-* **Google Play (Android - *Próximamente*)**
+* **Google Play (Android):** [Google Play Store](https://play.google.com/store/apps/details?id=dev.treecode.zombie.destination)
 * **App Store (iOS - *Próximamente*)**
 
 > **Notas de instalación:**
