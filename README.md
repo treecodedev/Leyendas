@@ -161,7 +161,7 @@ El prototipo web es la primera versión del juego, hecha para el navegador: incl
 
 ### Tiendas oficiales
 
-* **Google Play (Android):** [Google Play Store](https://play.google.com/store/apps/details?id=dev.treecode.zombie.destination)
+* **Google Play (Android):** [Google Play Store](https://play.google.com/store/apps/details?id=dev.treecode.leyendas)
 * **App Store (iOS):** *próximamente*
 
 > **Notas de instalación**
