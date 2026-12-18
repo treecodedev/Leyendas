@@ -143,6 +143,10 @@ Cada leyenda tiene su recorrido con un jefe al final. Al vencerla se desbloquea 
 
 **En pantallas táctiles**, el pulgar izquierdo mueve un joystick virtual (de lado corre, hacia abajo se agacha o rueda) y el pulgar derecho tiene un arco de botones: saltar, golpe, giro y especial. La pausa y el checkpoint están arriba.
 
+**¿Tienes un mando?** Conéctalo a tu teléfono o tableta por Bluetooth o USB y juega con los botones de la tabla. Mientras lo usas, los controles en pantalla desaparecen, y vuelven en cuanto tocas la pantalla.
+
+**En Android, el botón Atrás** no cierra el juego: pausa la partida, o te regresa a la pantalla anterior.
+
 ---
 
 ## Descargas y tiendas
